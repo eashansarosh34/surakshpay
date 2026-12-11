@@ -24,7 +24,7 @@ export default function Privacy() {
         <p>We take reasonable and industry-standard measures to help protect information about your business and your customers from loss, theft, misuse, and unauthorized access. Data in transit is encrypted via HTTPS.</p>
 
         <h2 className="text-2xl font-bold text-slate-900 mt-8 mb-4">5. Contact</h2>
-        <p>If you have any questions or concerns regarding our privacy practices or cookie policies at surakshpay.in, please reach out to us at eashansarosh@gmail.com.</p>
+        <p>If you have any questions or concerns regarding our privacy practices or cookie policies at surakshpay.in, please reach out to us at hello@surakshpay.in.</p>
       </main>
       <Footer />
     </>

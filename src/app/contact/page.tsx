@@ -13,15 +13,11 @@ export default function Contact() {
             <div className="space-y-6 text-slate-600">
               <div>
                 <strong className="block text-slate-900">Email</strong>
-                <a href="mailto:eashansarosh@gmail.com" className="text-blue-600 hover:underline">eashansarosh@gmail.com</a>
+                <a href="mailto:hello@surakshpay.in" className="text-blue-600 hover:underline">hello@surakshpay.in</a>
               </div>
               <div>
                 <strong className="block text-slate-900">Phone</strong>
                 <p>+91 98765 43210</p>
-              </div>
-              <div>
-                <strong className="block text-slate-900">Address</strong>
-                <p>Bhadradri Kothagudem<br/>Telangana, India</p>
               </div>
             </div>
           </div>

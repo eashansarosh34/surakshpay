@@ -24,7 +24,7 @@ export default function Refunds() {
         <p>In the rare event of a technical billing error or accidental duplicate charge originating from our payment gateway partners, a full refund for the incorrect duplicate charge will be issued within 5-7 business days of verification.</p>
         
         <h2 className="text-2xl font-bold text-slate-900 mt-8 mb-4">5. Contact Us</h2>
-        <p>If you have any questions about our Returns and Refunds Policy, or need help managing your subscription at surakshpay.in, please contact us at eashansarosh@gmail.com.</p>
+        <p>If you have any questions about our Returns and Refunds Policy, or need help managing your subscription at surakshpay.in, please contact us at hello@surakshpay.in.</p>
       </main>
       <Footer />
     </>

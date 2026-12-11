@@ -36,7 +36,6 @@ export function Footer() {
       </div>
       <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-slate-800 text-sm text-slate-500 flex flex-col md:flex-row justify-between items-center">
         <p>© 2026 SurakshPay. All rights reserved.</p>
-        <p className="mt-2 md:mt-0">Bhadradri Kothagudem, Telangana, India</p>
       </div>
     </footer>
   );

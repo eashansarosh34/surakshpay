@@ -22,7 +22,7 @@ export default function Terms() {
         <p>These terms shall be governed by and construed in accordance with the laws of India. Any disputes relating to these terms and conditions shall be subject to the exclusive jurisdiction of the courts of Telangana, India.</p>
 
         <h2 className="text-2xl font-bold text-slate-900 mt-8 mb-4">5. Contact</h2>
-        <p>If you have any questions about these Terms, please contact us at eashansarosh@gmail.com.</p>
+        <p>If you have any questions about these Terms, please contact us at hello@surakshpay.in.</p>
       </main>
       <Footer />
     </>

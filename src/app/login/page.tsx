@@ -132,7 +132,6 @@ export default function Login() {
               </div>
               <div className="relative flex justify-center text-sm">
                 <span className="px-2 bg-white text-slate-500 text-center">
-                  Demo Merchant: eashanmoon77@gmail.com<br/>
                   Admin: admin@surakshpay.in
                 </span>
               </div>
